@@ -1,6 +1,17 @@
 {
-  "latest": "1.2.1",
+  "latest": "1.3.1",
   "versions": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-10",
+      "macos": "https://github.com/mugic-dev/mugic-plugin-downloads/releases/download/wizard-v1.3.1/MUGIC-Wizard-1.3.1-universal.pkg",
+      "windows": "https://github.com/mugic-dev/mugic-plugin-downloads/releases/download/wizard-v1.3.1/MUGIC-Wizard-1.3.1-windows-x64.zip",
+      "macosReadme": "https://github.com/mugic-dev/mugic-plugin-downloads/releases/download/wizard-v1.3.1/MUGIC-Wizard-1.3.1-MACOS-README.md",
+      "windowsReadme": "https://github.com/mugic-dev/mugic-plugin-downloads/releases/download/wizard-v1.3.1/MUGIC-Wizard-1.3.1-WINDOWS-README.md",
+      "macosGuide": "guides/1.3.1/macos.html",
+      "windowsGuide": "guides/1.3.1/windows.html",
+      "notes": "**New**\n\n- **Forget your Wi-Fi network.** On the first page of the setup, the saved network now has a **Forget**\n  button (with a question first). MUGIC then no longer knows that network, and you can set up another one\n  later. Works with any MUGIC firmware.\n- **Choose the UDP port.** Most people keep 4000. If you want to receive several MUGICs on one computer over\n  Wi-Fi, give each its own port (4001, 4002 and so on): when you set up your network (a new **Select the\n  port** page), on MUGIC's own network (a **UDP port** field under the password), and in **Advanced\n  settings**. Ports go from 1024 to 65535.\n- The last page now names the port MUGIC sends to, for Max and other OSC apps."
+    },
     {
       "version": "1.2.1",
       "date": "2026-11-08",
